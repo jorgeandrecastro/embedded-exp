@@ -1,10 +1,10 @@
 [package]
 name = "embedded-exp"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 authors = ["Jorge Andre Castro <georgeandrec@gmail.com>"]
-license = "GPL-2.0-or-later"
-description = "Exponentielle valeurs neégatives en virgule fixe Q15 pour systèmes embarqués `no_std`, zéro dépendance"
+license = "MIT OR Apache-2.0"
+description = "Fixed-point Q15 exponential for negative values in `no_std` embedded systems, zero dependencies"
 repository = "https://github.com/jorgeandrecastro/embedded-exp"
 documentation = "https://docs.rs/embedded-exp"
 readme = "README.md"
@@ -14,7 +14,7 @@ categories = ["mathematics", "no-std", "embedded"]
 
 [profile.release]
 opt-level = "z"     
-lto = true           # Link-Time Optimization pour de meilleures performances
+lto = true           # Link-Time Optimization for better performance
 codegen-units = 1    
-panic = "abort"      # Indispensable pour un environnement sans OS (no_std)
-strip = true         # Nettoyage des symboles pour réduire le poids
+panic = "abort"      # Essential for a no-OS environment (no_std)
+strip = true         # Strip symbols to reduce binary size
